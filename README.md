@@ -9,7 +9,7 @@ Each directory in this repository contains a self-contained project with its own
 
 ```text
 .
-├── 📂 project-1-sms-spam-detection/    # NLP: TF-IDF & Binary Text Classification
-├── 📂 project-2-customer-churn/        # Tabular: Churn Prediction & XGBoost
-├── 📂 project-3-housing-prices/        # Regression: Feature Engineering & Ridge/Lasso
-└── README.md                            # Main portfolio overview
+├── 📂 project-1-sms-spam-detection   
+├── 📂 project-2-coming soon        
+├── 📂 project-3-coming soon  
+└── README.md                            
